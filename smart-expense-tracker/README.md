@@ -1,57 +1,68 @@
-# 💰 FinTech Expense & Financial Intelligence Platform
+# AI-Enabled FinTech Expense & Financial Intelligence Platform
 
-A full-stack Smart Expense Tracker Web Application designed to help users manage income, track expenses, monitor monthly budgets, and analyze their financial activities through a simple and interactive dashboard.
+A full-stack web application designed to simplify personal financial management through income and expense tracking, budget management, monthly financial summaries, and category-wise spending analysis.
 
-## 🚀 Project Overview
+## Project Overview
 
-The platform provides a centralized solution for personal expense management. Users can record income and expenses, monitor monthly financial summaries, manage category-wise budgets, and import transaction data using CSV files.
+The AI-Enabled FinTech Expense & Financial Intelligence Platform is a web-based application that helps users manage their daily financial activities in one place.
 
-## ✨ Key Features
+Users can record income and expenses, monitor their monthly financial performance, manage category-wise budgets, and import transaction records using CSV files.
 
-- **User Authentication:** Secure registration and login using JWT and bcrypt password hashing.
-- **Income & Expense Tracking:** Add, view, and delete financial transactions.
-- **Financial Dashboard:** View monthly income, expenses, and balance.
-- **Category-wise Analysis:** Monitor spending across different categories.
-- **Budget Management:** Set monthly budgets for individual expense categories.
-- **CSV Import:** Import transactions using a structured CSV file.
-- **REST API:** Backend API endpoints for authentication, transactions, budgets, and reports.
-- **Responsive Interface:** User-friendly frontend with responsive styling.
+The project demonstrates full-stack web development concepts, REST API integration, database management, and user authentication.
 
-## 🛠️ Technology Stack
+## Key Features
 
-| Component | Technologies |
+- User Registration and Login
+- JWT-Based Authentication
+- Income and Expense Management
+- Add, View, and Delete Transactions
+- Monthly Financial Dashboard
+- Income, Expense, and Balance Summary
+- Category-Wise Spending Analysis
+- Monthly Category Budget Management
+- CSV Transaction Import
+- REST API Integration
+- Responsive User Interface
+
+## Technology Stack
+
+| Category | Technology |
 |---|---|
-| Frontend | React.js, Vite |
-| Backend | Node.js, Express.js |
+| Frontend | React.js |
+| Build Tool | Vite |
+| Backend | Node.js |
+| Framework | Express.js |
 | Database | SQLite |
-| Authentication | JWT, bcrypt |
+| Authentication | JWT |
+| Password Security | bcrypt |
 | Styling | Custom CSS |
-| CSV Processing | CSV Import |
+| Version Control | Git and GitHub |
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ```text
-Smart-Expense-Tracker/
-│
-├── client/
-│   ├── src/
-│   └── package.json
-│
-├── server/
-│   ├── index.js
-│   ├── .env.example
-│   └── package.json
-│
-├── package.json
-├── .gitignore
-└── README.md
+AI-Enabled-FinTech-Expense-Platform/
+|
+|-- client/
+|   |-- src/
+|   |-- public/
+|   |-- package.json
+|
+|-- server/
+|   |-- index.js
+|   |-- .env.example
+|   |-- package.json
+|
+|-- package.json
+|-- .gitignore
+|-- README.md
 ```
 
-## ⚙️ Installation & Setup
+## Installation and Setup
 
 ### Prerequisites
 
-- Node.js 18 or newer
+- Node.js 18 or above
 - npm
 - Git
 
@@ -61,7 +72,7 @@ Smart-Expense-Tracker/
 git clone https://github.com/Pranali-mcerc/AI-Enabled-Fintech-Expense-Financial-Intelligence-Platform.git
 ```
 
-### Step 2: Navigate to Project
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd AI-Enabled-Fintech-Expense-Financial-Intelligence-Platform
@@ -76,82 +87,107 @@ npm run install:all
 
 ### Step 4: Configure Environment Variables
 
-Create a `.env` file inside the `server` folder using `.env.example` as a reference.
+Create a `.env` file inside the server directory using `.env.example` as a reference.
 
-Configure a strong JWT secret before deployment.
+Configure the required environment variables, including a strong JWT secret.
 
-### Step 5: Start the Application
+### Step 5: Run the Application
 
 ```bash
 npm run dev
 ```
 
-### Step 6: Open in Browser
+### Step 6: Access the Application
 
-Frontend: http://localhost:5173
+Frontend:
+http://localhost:5173
 
-Backend API: http://localhost:3001
+Backend API:
+http://localhost:3001
 
-## 📊 CSV Import Format
+## CSV Import Format
 
-The application supports importing transaction data using the following CSV structure:
+The application supports importing transaction records through CSV files.
+
+Example:
 
 ```csv
 date,description,amount,type,category
 2026-12-01,Salary,25000,income,Salary
 2026-12-02,Groceries,850,expense,Food
+2026-12-03,Travel,500,expense,Transport
 ```
 
 Note: The current CSV importer supports a simple comma-separated format.
 
-## 🔗 Main API Endpoints
+## API Endpoints
 
-| Method | Endpoint | Description |
+| HTTP Method | Endpoint | Description |
 |---|---|---|
-| POST | /api/auth/register | Register a user |
-| POST | /api/auth/login | User login |
-| GET | /api/transactions | Fetch transactions |
-| POST | /api/transactions | Add transaction |
-| DELETE | /api/transactions/:id | Delete transaction |
-| GET | /api/budgets | Fetch budgets |
-| POST | /api/budgets | Create budget |
-| GET | /api/reports/summary | Monthly financial summary |
-| POST | /api/import/csv | Import CSV transactions |
-| GET | /api/health | API health check |
+| POST | /api/auth/register | User Registration |
+| POST | /api/auth/login | User Login |
+| GET | /api/transactions | Fetch Transactions |
+| POST | /api/transactions | Add Transaction |
+| DELETE | /api/transactions/:id | Delete Transaction |
+| GET | /api/budgets | Fetch Budgets |
+| POST | /api/budgets | Create Budget |
+| GET | /api/reports/summary | Monthly Financial Summary |
+| POST | /api/import/csv | Import CSV Transactions |
+| GET | /api/health | API Health Check |
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
-- AI-powered financial insights and spending recommendations.
-- Smart expense categorization.
-- Receipt scanning using OCR.
-- Bank account integration.
-- Multi-currency expense tracking.
-- Recurring payment management.
-- Advanced financial analytics.
-- Progressive Web App (PWA) support.
+The following features are planned for future development:
 
-*These are planned enhancements and are not part of the current MVP.*
+- AI-Powered Financial Insights
+- Intelligent Expense Categorization
+- Receipt Scanning Using OCR
+- Bank Account Integration
+- Multi-Currency Expense Tracking
+- Recurring Payment Management
+- Advanced Financial Analytics
+- Progressive Web App Support
 
-## 🔐 Security Notes
+Note: These are planned enhancements and are not implemented in the current MVP.
 
-This project is currently an educational MVP intended for local demonstration.
+## Security Considerations
+
+This project is currently an educational MVP intended for demonstration purposes.
 
 Before production deployment:
+
 - Configure a strong JWT secret.
-- Restrict CORS to trusted frontend origins.
 - Enable HTTPS.
-- Add rate limiting and request validation.
+- Restrict CORS to trusted frontend origins.
+- Implement rate limiting.
+- Validate incoming API requests.
 - Configure database backups.
 - Review authentication and session security.
 
-## 👩‍💻 Developer
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Full-Stack Web Application Development
+- React.js Frontend Development
+- REST API Development
+- Node.js and Express.js
+- Database Integration Using SQLite
+- JWT-Based Authentication
+- Git and GitHub Version Control
+
+## Developer
 
 **Pranali Golesar**
 
-BE Artificial Intelligence & Data Science
+BE Artificial Intelligence and Data Science
 
 GitHub: https://github.com/Pranali-mcerc
 
+## Project Repository
+
+https://github.com/Pranali-mcerc/AI-Enabled-Fintech-Expense-Financial-Intelligence-Platform
+
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
+If you find this project interesting, feel free to explore the repository.

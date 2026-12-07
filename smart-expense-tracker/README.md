@@ -1,38 +1,100 @@
-# Smart Expense Tracker Web App
+# 💰 FinTech Expense & Financial Intelligence Platform
 
-A working full-stack MVP for recording income and expenses, viewing monthly totals and category spending, setting monthly category budgets, deleting transactions, and importing simple CSV files.
+A full-stack Smart Expense Tracker Web Application designed to help users manage income, track expenses, monitor monthly budgets, and analyze their financial activities through a simple and interactive dashboard.
 
-## Tech stack
-- Frontend: React 18 + Vite + responsive custom CSS
-- Backend: Node.js + Express
-- Database: SQLite (`better-sqlite3`) — local setup is intentionally lightweight for a quick student demo
-- Authentication: JWT + bcrypt password hashing
+## 🚀 Project Overview
 
-> Scope note: This submission-ready MVP does not yet implement Prisma/PostgreSQL, bank integrations, real receipt OCR, live foreign-exchange rates, recurring-payment scheduler, or PWA offline caching. Do not claim those features are implemented. They are documented future enhancements.
+The platform provides a centralized solution for personal expense management. Users can record income and expenses, monitor monthly financial summaries, manage category-wise budgets, and import transaction data using CSV files.
 
-## Requirements
-Install Node.js 18 or newer. Internet is required for the first dependency installation.
+## ✨ Key Features
 
-## Run locally
-Open a terminal in the project root:
+- **User Authentication:** Secure registration and login using JWT and bcrypt password hashing.
+- **Income & Expense Tracking:** Add, view, and delete financial transactions.
+- **Financial Dashboard:** View monthly income, expenses, and balance.
+- **Category-wise Analysis:** Monitor spending across different categories.
+- **Budget Management:** Set monthly budgets for individual expense categories.
+- **CSV Import:** Import transactions using a structured CSV file.
+- **REST API:** Backend API endpoints for authentication, transactions, budgets, and reports.
+- **Responsive Interface:** User-friendly frontend with responsive styling.
+
+## 🛠️ Technology Stack
+
+| Component | Technologies |
+|---|---|
+| Frontend | React.js, Vite |
+| Backend | Node.js, Express.js |
+| Database | SQLite |
+| Authentication | JWT, bcrypt |
+| Styling | Custom CSS |
+| CSV Processing | CSV Import |
+
+## 🏗️ Project Architecture
+
+```text
+Smart-Expense-Tracker/
+│
+├── client/
+│   ├── src/
+│   └── package.json
+│
+├── server/
+│   ├── index.js
+│   ├── .env.example
+│   └── package.json
+│
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Node.js 18 or newer
+- npm
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Pranali-mcerc/AI-Enabled-Fintech-Expense-Financial-Intelligence-Platform.git
+```
+
+### Step 2: Navigate to Project
+
+```bash
+cd AI-Enabled-Fintech-Expense-Financial-Intelligence-Platform
+```
+
+### Step 3: Install Dependencies
 
 ```bash
 npm install
 npm run install:all
 ```
 
-Create `server/.env` by copying `server/.env.example`. You may keep the local development secret for a classroom demo; use a strong secret for deployment.
+### Step 4: Configure Environment Variables
 
-Start both apps from the project root:
+Create a `.env` file inside the `server` folder using `.env.example` as a reference.
+
+Configure a strong JWT secret before deployment.
+
+### Step 5: Start the Application
 
 ```bash
 npm run dev
 ```
 
-Open http://localhost:5173. The API runs at http://localhost:3001. The SQLite database file is created automatically at `server/expenses.db`.
+### Step 6: Open in Browser
 
-## CSV format
-Use a header row with these columns in this order:
+Frontend: http://localhost:5173
+
+Backend API: http://localhost:3001
+
+## 📊 CSV Import Format
+
+The application supports importing transaction data using the following CSV structure:
 
 ```csv
 date,description,amount,type,category
@@ -40,22 +102,56 @@ date,description,amount,type,category
 2026-12-02,Groceries,850,expense,Food
 ```
 
-The CSV importer is a simple comma-separated demo importer; it is not intended for complex bank exports containing quoted commas.
+Note: The current CSV importer supports a simple comma-separated format.
 
-## Main API routes
-- `POST /api/auth/register`, `POST /api/auth/login`
-- `GET /api/transactions`, `POST /api/transactions`, `DELETE /api/transactions/:id`
-- `GET /api/budgets`, `POST /api/budgets`
-- `GET /api/reports/summary?month=YYYY-MM`
-- `POST /api/import/csv`
-- `GET /api/health`
+## 🔗 Main API Endpoints
 
-## Suggested demo flow
-1. Register an account.
-2. Add an income transaction (e.g. Salary 25000).
-3. Add a few expenses in different categories.
-4. Show monthly income, expenses, balance, and category breakdown.
-5. Set a category budget and import the sample CSV.
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | /api/auth/register | Register a user |
+| POST | /api/auth/login | User login |
+| GET | /api/transactions | Fetch transactions |
+| POST | /api/transactions | Add transaction |
+| DELETE | /api/transactions/:id | Delete transaction |
+| GET | /api/budgets | Fetch budgets |
+| POST | /api/budgets | Create budget |
+| GET | /api/reports/summary | Monthly financial summary |
+| POST | /api/import/csv | Import CSV transactions |
+| GET | /api/health | API health check |
 
-## Security and production notes
-This is an educational local MVP. Before public deployment, configure a strong `JWT_SECRET`, restrict CORS to the deployed frontend, add rate limiting and request validation, use HTTPS, add database backups, and review authentication/session handling.
+## 🔮 Future Enhancements
+
+- AI-powered financial insights and spending recommendations.
+- Smart expense categorization.
+- Receipt scanning using OCR.
+- Bank account integration.
+- Multi-currency expense tracking.
+- Recurring payment management.
+- Advanced financial analytics.
+- Progressive Web App (PWA) support.
+
+*These are planned enhancements and are not part of the current MVP.*
+
+## 🔐 Security Notes
+
+This project is currently an educational MVP intended for local demonstration.
+
+Before production deployment:
+- Configure a strong JWT secret.
+- Restrict CORS to trusted frontend origins.
+- Enable HTTPS.
+- Add rate limiting and request validation.
+- Configure database backups.
+- Review authentication and session security.
+
+## 👩‍💻 Developer
+
+**Pranali Golesar**
+
+BE Artificial Intelligence & Data Science
+
+GitHub: https://github.com/Pranali-mcerc
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
